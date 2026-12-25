@@ -1,0 +1,6 @@
+{
+  "$version": "1",
+  "name": "Tmp on Flash",
+  "version": "1.0",
+  "description": "Unpacks print files to flash instead of RAM"
+}
